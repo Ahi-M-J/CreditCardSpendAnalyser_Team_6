@@ -1,0 +1,9 @@
+src
+|--api\v1
+        |--routes(query.py,upload.py)
+        |--schemas(query_schema.py)
+        |--services(query_service.py)
+        |--agents(agent.py)
+|--tools(tools.py)
+|--core(db.py)
+|--ingestion(docling_parser.py,ingestion.py)
